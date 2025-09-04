@@ -1,8 +1,3 @@
-<!-- Banner -->
-<p align="center">
-  <img src="docs/banner.png" alt="Weather Dashboard Banner" width="100%">
-</p>
-
 # 🌦️ Live Weather & Air Quality Analytics Dashboard
 ### Real-time climate insights for smarter decisions | Powered by API + Power BI
 
@@ -57,8 +52,7 @@ It transforms raw API feeds into structured, interactive analytics that help use
 
 ## 🔗 Live Demo / Links
 - 🔗 **GitHub Repo**: (this page)  
-- 🌐 **Power BI Service Demo**: *https://app.powerbi.com/view?r=eyJrIjoiZDYyODkwOTYtNTMzZi00N2I0LThkOWItMzhlMzY2ZTExOTQ5IiwidCI6IjI1Y2UwMjYxLWJiZDYtNDljZC1hMWUyLTU0MjYwODg2ZDE1OSJ9*  
-- 👔 **LinkedIn**: *https://www.linkedin.com/in/tushar-kshirsagar11/*  
+- 🌐 **Power BI Service Demo**: [Link](https://app.powerbi.com/viewr=eyJrIjoiZDYyODkwOTYtNTMzZi00N2I0LThkOWItMzhlMzY2ZTExOTQ5IiwidCI6IjI1Y2UwMjYxLWJiZDYtNDljZC1hMWUyLTU0MjYwODg2ZDE1OSJ9)
 
 ---
 
@@ -83,6 +77,6 @@ It transforms raw API feeds into structured, interactive analytics that help use
 **[Tushar Kshirsagar]** – Data Analyst | Power BI Developer | API Integration Specialist  
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/tushar-kshirsagar11/)   
-- 📧 kshirsagartushar335@gmail.com](mailto:your@email.com)  
+- 📧 [kshirsagartushar335@gmail.com](mailto:your@email.com)  
 
 ---
